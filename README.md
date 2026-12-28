@@ -72,6 +72,7 @@ python3 -m quant_signal_mcp --http --host 127.0.0.1 --port 8080
 
 - **R7lab Crypto Intelligence Hub**: [https://r7ai.xyz/crypto](https://r7ai.xyz/crypto)
 - **Hosted Remote MCP Server**: [https://r7ai.xyz/mcp](https://r7ai.xyz/mcp)
+- **Equities & Crypto Multi-Factor Quant Signal & Risk CLI Pro ($9)**: [https://www.agensi.io/skills/equities-crypto-multi-factor-quant-signal-risk-cli-pro](https://www.agensi.io/skills/equities-crypto-multi-factor-quant-signal-risk-cli-pro)
 - **Crypto Perps Funding, Arbitrage & Technical Scanner Pro CLI ($7)**: [https://www.agensi.io/skills/crypto-perps-funding-arbitrage-technical-scanner-pro-cli](https://www.agensi.io/skills/crypto-perps-funding-arbitrage-technical-scanner-pro-cli)
 
 ## Development & Tests
