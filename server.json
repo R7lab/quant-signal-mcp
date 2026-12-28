@@ -1,0 +1,58 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/quant-signal-mcp",
+  "title": "Quant Signal MCP (R7lab)",
+  "description": "Open-source zero-key Equities & Crypto quant signal, walk-forward backtest & risk sizing MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/R7lab/quant-signal-mcp",
+  "repository": {
+    "url": "https://github.com/R7lab/quant-signal-mcp",
+    "source": "github",
+    "id": "1515502350"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/quant-signal-mcp:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "license": "MIT",
+      "runtimeDependencies": "none (pure Python stdlib >= 3.10)",
+      "transports": [
+        "stdio",
+        "streamable-http"
+      ],
+      "categories": [
+        "quant",
+        "equities",
+        "crypto",
+        "backtesting",
+        "risk-management",
+        "technical-analysis",
+        "portfolio"
+      ],
+      "tools": [
+        "quant_asset_signal: Multi-horizon momentum, EMA trend, RSI/Bollinger, volatility regime, ATR stop/target & Kelly cap",
+        "quant_basket_scan: Parallel multi-asset equities + crypto ranking by composite factor score & risk regime",
+        "walkforward_backtest: Leak-free out-of-sample walk-forward Sharpe, Sortino, MaxDD, VaR & CVaR vs Buy & Hold",
+        "position_risk_sizer: ATR stop distance, 2R/3.5R targets, fixed-fractional sizing & OOS quarter-Kelly cap"
+      ],
+      "cryptoHub": "https://r7ai.xyz/crypto",
+      "hostedRemoteMcp": "https://r7ai.xyz/mcp"
+    }
+  }
+}

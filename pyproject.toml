@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quant-signal-mcp"
+version = "1.0.0"
+description = "Zero-API-key open-source Equities & Crypto Multi-Factor Quant Signal, Walk-Forward Backtest & Risk Sizing MCP server"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "R7lab" }]
+keywords = [
+    "mcp",
+    "quant",
+    "quantitative-finance",
+    "equities",
+    "crypto",
+    "multi-factor",
+    "backtest",
+    "walk-forward",
+    "sharpe",
+    "kelly-criterion",
+    "atr",
+    "risk-management",
+    "yahoo-finance",
+    "binance",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/R7lab/quant-signal-mcp"
+Repository = "https://github.com/R7lab/quant-signal-mcp"
+Issues = "https://github.com/R7lab/quant-signal-mcp/issues"
+Documentation = "https://r7ai.xyz/crypto"
+
+[project.scripts]
+quant-signal-mcp = "quant_signal_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["quant_signal_mcp*"]
